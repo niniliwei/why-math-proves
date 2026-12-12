@@ -1,0 +1,95 @@
+{
+  "engine": "speech-cli",
+  "speaker": "zh_female_vv_uranus_bigtts",
+  "generatedAt": "2026-12-12T05:02:22.929Z",
+  "tracks": {
+    "p-1": {
+      "file": "./audio/p-1.mp3",
+      "durationSec": 21.48
+    },
+    "p-2": {
+      "file": "./audio/p-2.mp3",
+      "durationSec": 22.32
+    },
+    "p-3": {
+      "file": "./audio/p-3.mp3",
+      "durationSec": 23.11
+    },
+    "p-4": {
+      "file": "./audio/p-4.mp3",
+      "durationSec": 14.28
+    },
+    "a1-1": {
+      "file": "./audio/a1-1.mp3",
+      "durationSec": 36.55
+    },
+    "a1-2": {
+      "file": "./audio/a1-2.mp3",
+      "durationSec": 22.06
+    },
+    "a1-3": {
+      "file": "./audio/a1-3.mp3",
+      "durationSec": 26.45
+    },
+    "a2-1": {
+      "file": "./audio/a2-1.mp3",
+      "durationSec": 15.26
+    },
+    "a2-2": {
+      "file": "./audio/a2-2.mp3",
+      "durationSec": 24.65
+    },
+    "a2-3": {
+      "file": "./audio/a2-3.mp3",
+      "durationSec": 22.06
+    },
+    "a2-4": {
+      "file": "./audio/a2-4.mp3",
+      "durationSec": 20.3
+    },
+    "a3-1": {
+      "file": "./audio/a3-1.mp3",
+      "durationSec": 22.63
+    },
+    "a3-2": {
+      "file": "./audio/a3-2.mp3",
+      "durationSec": 30.46
+    },
+    "a3-3": {
+      "file": "./audio/a3-3.mp3",
+      "durationSec": 19.92
+    },
+    "a4-1": {
+      "file": "./audio/a4-1.mp3",
+      "durationSec": 31.1
+    },
+    "a4-2": {
+      "file": "./audio/a4-2.mp3",
+      "durationSec": 28.08
+    },
+    "a4-3": {
+      "file": "./audio/a4-3.mp3",
+      "durationSec": 16.66
+    },
+    "a5-1": {
+      "file": "./audio/a5-1.mp3",
+      "durationSec": 20.06
+    },
+    "a5-2": {
+      "file": "./audio/a5-2.mp3",
+      "durationSec": 26.9
+    },
+    "a5-3": {
+      "file": "./audio/a5-3.mp3",
+      "durationSec": 23.09
+    },
+    "e-1": {
+      "file": "./audio/e-1.mp3",
+      "durationSec": 16.46
+    },
+    "e-2": {
+      "file": "./audio/e-2.mp3",
+      "durationSec": 23.69
+    }
+  }
+}
