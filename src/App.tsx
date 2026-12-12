@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { soundEngine, type AudioCacheStats } from './audio/SoundEngine';
 import { BottomCinemaDeck, TopStarRail, type PlaybackMode } from './components/CinemaChrome';
-import { PlayIcon, SparkleIcon } from './components/Icons';
+import { PlayIcon, SparkleIcon, GitHubIcon } from './components/Icons';
 import { Act1NileRope } from './scenes/Act1NileRope';
 import { Act2CircleParadox } from './scenes/Act2CircleParadox';
 import { Act3AxiomTower } from './scenes/Act3AxiomTower';
@@ -9,7 +9,7 @@ import { Act4HistoryCurvature } from './scenes/Act4HistoryCurvature';
 import { Act5WilesBridge } from './scenes/Act5WilesBridge';
 import { EpiloguePassport } from './scenes/EpiloguePassport';
 import { PrologueFermat } from './scenes/PrologueFermat';
-import { ACTS, FLAT_BEATS, getActFirstBeatIndex, type StampId } from './story/scenes';
+import { ACTS, FLAT_BEATS, GITHUB_REPO_URL, getActFirstBeatIndex, type StampId } from './story/scenes';
 
 const SPEEDS = [0.85, 1, 1.25] as const;
 const ORDERED_BEAT_IDS = FLAT_BEATS.map((b) => b.id);
@@ -424,6 +424,16 @@ export function App() {
               </>
             )}
           </div>
+
+          <a
+            className="opening-repo-link"
+            href={GITHUB_REPO_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <GitHubIcon />
+            <span>GitHub</span>
+          </a>
         </main>
       ) : (
         <>

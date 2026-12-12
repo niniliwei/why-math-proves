@@ -1,3 +1,5 @@
+export const GITHUB_REPO_URL = 'https://github.com/niniliwei/why-math-proves';
+
 export type ActId =
   | 'prologue'
   | 'act1'

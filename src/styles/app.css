@@ -170,6 +170,28 @@
   color: var(--ink-muted);
 }
 
+.opening-repo-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--border-subtle);
+  background: rgba(22, 35, 60, 0.52);
+  color: var(--ink-secondary);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  text-decoration: none;
+  transition: border-color 0.2s, color 0.2s, background 0.2s, transform 0.2s;
+}
+
+.opening-repo-link:hover {
+  border-color: var(--brass);
+  color: var(--brass-bright);
+  background: rgba(229, 184, 105, 0.1);
+  transform: translateY(-1px);
+}
+
 /* Top Star-Rail Header */
 .top-star-rail {
   position: relative;
@@ -271,6 +293,7 @@
   color: var(--ink-secondary);
   border: 1px solid var(--border-subtle);
   background: rgba(22, 35, 60, 0.65);
+  text-decoration: none;
   transition: all 0.2s;
   white-space: nowrap;
 }
@@ -680,6 +703,14 @@
   .pill-toggle {
     padding: 5px 9px;
     font-size: 11px;
+  }
+
+  .repo-link-label {
+    display: none;
+  }
+
+  .repo-link-pill {
+    padding: 5px 8px;
   }
 }
 

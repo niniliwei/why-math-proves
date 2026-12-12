@@ -1,7 +1,8 @@
-import { ACTS, type FlatBeat, type StampId } from '../story/scenes';
+import { ACTS, GITHUB_REPO_URL, type FlatBeat, type StampId } from '../story/scenes';
 import {
   CompassIcon,
   FullscreenIcon,
+  GitHubIcon,
   NextIcon,
   PauseIcon,
   PlayIcon,
@@ -82,6 +83,16 @@ export function TopStarRail({
           <SparkleIcon />
           <span>自由实验</span>
         </button>
+        <a
+          className="pill-toggle repo-link-pill"
+          href={GITHUB_REPO_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="GitHub"
+        >
+          <GitHubIcon />
+          <span className="repo-link-label">GitHub</span>
+        </a>
       </div>
     </header>
   );
